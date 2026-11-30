@@ -1,1 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>내 영화 보드</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>내 영화 보드</h1>
+    <nav>
+      <a href="#board">보드</a>
+    </nav>
+  </header>
 
+  <main>
+    <div class="toolbar">
+      <input id="q" type="search" placeholder="영화 제목 검색">
+      <fieldset id="typeFilter">
+        <legend>보기</legend>
+        <label><input type="radio" name="type" value="all" checked> 전체</label>
+        <label><input type="radio" name="type" value="mine"> 내 영화</label>
+        <label><input type="radio" name="type" value="boxoffice"> 박스오피스</label>
+      </fieldset>
+      <label for="sort">정렬</label>
+      <select id="sort">
+        <option value="rating">평점순</option>
+        <option value="year">최신 개봉순</option>
+        <option value="title">제목 가나다순</option>
+      </select>
+      <p><span id="count"></span>, 찜 <span id="likeCount">0</span>편</p>
+    </div>
+
+    <section class="board" id="board"></section>
+    <p class="state-empty">조건에 맞는 영화가 없습니다.</p>
+
+    <dialog id="detail">
+      <div id="detailBody"></div>
+      <button type="button" id="closeDetail">닫기</button>
+    </dialog>
+  </main>
+
+  <footer>
+    <p>이 사이트는 TMDB API를 사용하지만 TMDB의 보증이나 인증을 받지 않았습니다. This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+    <p>포스터와 영화 정보: TMDB (https://www.themoviedb.org)</p>
+    <p>박스오피스 데이터: 영화진흥위원회 영화관입장권통합전산망(KOBIS)</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
