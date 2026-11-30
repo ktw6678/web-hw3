@@ -5,7 +5,7 @@ const movies = [
     date: "2018-12-12",
     rating: 8.4,
     audience: 0,
-    poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREy-CbcTJb2D7fLrxuXnvPT7TCMVWdOOETTrMBl7BL4Q&s=10",
+    poster: "/iiZZdoqrETBv6idJyaugDWBISoH.jpg",
     type: "mine",
     rank: null,
     overview: "평행세계의 스파이더맨들이 한자리에 모여 차원의 균열을 막기 위해 나선다."
@@ -38,7 +38,7 @@ const movies = [
     date: "2004-06-30",
     rating: 7.5,
     audience: 0,
-    poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNerZd1DtF4Kjdj-II1S8v-28xwdP1ajD6Ws2Fm-HKog&s=10",
+    poster: "/olxpyDd9rJ2gFIN1hZG5FODwK98.jpg",
     type: "mine",
     rank: null,
     overview: "일상과 히어로 역할 사이에서 흔들리는 피터 앞에 닥터 옥토퍼스가 등장한다."
@@ -49,7 +49,7 @@ const movies = [
     date: "2012-06-28",
     rating: 7.0,
     audience: 0,
-    poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnwecgEehTWctvi7Ow2ZF38ZmC8oUqTQGMLU9s0unaKw&s=10",
+    poster: "/dQ8TOCYhcfFqhHU6ljIVN6hK190.jpg",
     type: "mine",
     rank: null,
     overview: "부모님의 흔적을 쫓던 피터 파커가 오스코프 연구소 실험으로 특별한 능력을 얻는다."
@@ -93,7 +93,7 @@ const movies = [
     date: "2017-10-03",
     rating: 7.8,
     audience: 6880000,
-    poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN8J-kC_kNgiTYEPRC1yyAVqZD6uvoiano3qmZLhaMMg&s=10",
+    poster: "/r6pMeiTeOohprIo4L8ouL98c4jM.jpg",
     type: "boxoffice",
     rank: 4,
     overview: "가리봉동 일대를 장악한 신흥 범죄조직을 소탕하려는 강력반 형사들의 작전."
