@@ -5,7 +5,7 @@ const movies = [
     date: "2018-12-12",
     rating: 8.4,
     audience: 0,
-    poster: "/iiZZdoqrETBv6idJyaugDWBISoH.jpg",
+    poster: "https://media.themoviedb.org/t/p/w300_and_h450_face/d9V6Q9vpVpmaca7vwSUbCajtDb3.jpg",
     type: "mine",
     rank: null,
     overview: "평행세계의 스파이더맨들이 한자리에 모여 차원의 균열을 막기 위해 나선다."
@@ -38,7 +38,7 @@ const movies = [
     date: "2004-06-30",
     rating: 7.5,
     audience: 0,
-    poster: "/olxpyDd9rJ2gFIN1hZG5FODwK98.jpg",
+    poster: "https://media.themoviedb.org/t/p/w300_and_h450_face/kHY0fWF4fq1zPg7G1Pro8cTqGha.jpg",
     type: "mine",
     rank: null,
     overview: "일상과 히어로 역할 사이에서 흔들리는 피터 앞에 닥터 옥토퍼스가 등장한다."
@@ -93,7 +93,7 @@ const movies = [
     date: "2017-10-03",
     rating: 7.8,
     audience: 6880000,
-    poster: "/46u8776136976651020.jpg",
+    poster: "https://media.themoviedb.org/t/p/w300_and_h450_face/sVwbHA4nhw389PwpDzkJam4WMoB.jpg",
     type: "boxoffice",
     rank: 4,
     overview: "가리봉동 일대를 장악한 신흥 범죄조직을 소탕하려는 강력반 형사들의 작전."
